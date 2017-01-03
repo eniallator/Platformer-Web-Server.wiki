@@ -1,5 +1,3 @@
-Welcome to the Platformer-Web-Server wiki!
-
 Two main purposes: distribute binaries, and download maps
 
 Milestone 1 - Download:
