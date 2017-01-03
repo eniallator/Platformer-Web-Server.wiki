@@ -8,6 +8,8 @@ Milestone 2 - List Maps:
 
 Add a list to the website for all maps; for this milestone the maps should be manually added to the server, with instructions to PR into the repo to add a new map, and instructions to copy the map to the right location on download
 
+Milestone 2.5 - Use a database (mysql?) for storing maps metadata.
+
 Milestone 3 - Publish Maps:
 
 - Add a login to both the game and the maps section on the website (using OAuth)
